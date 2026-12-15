@@ -1,0 +1,16 @@
+# Local CV / resume files (keep private)
+resumes/*
+!resumes/.gitkeep
+
+# Local SQLite database & transient files (kept local for privacy)
+jobs.db
+jobs.db-wal
+jobs.db-shm
+
+# Generated application packets (uncomment if you want packets untracked in git)
+# applications/*.md
+
+# Python cache & OS files
+__pycache__/
+*.py[cod]
+.DS_Store

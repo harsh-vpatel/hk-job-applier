@@ -1,0 +1,42 @@
+[
+  {
+    "portal": "jobsdb_hk",
+    "job_url": "https://hk.jobsdb.com/job/88412011?type=standout&ref=search-standalone",
+    "title": "Senior Backend Engineer (Python / FastAPI)",
+    "company": "Pacific PayTech (Hong Kong) Limited",
+    "location": "Central, Hong Kong",
+    "salary": "HK$58,000 - HK$72,000/month",
+    "apply_type": "portal_easy_apply",
+    "job_description": "Build and scale payment settlement APIs using Python, FastAPI, PostgreSQL, and AWS ECS. Cantonese and English fluency preferred. Hong Kong Permanent Resident or IANG welcome."
+  },
+  {
+    "portal": "jobsdb_hk",
+    "job_url": "https://hk.jobsdb.com/job/88419999?utm_source=email_alert",
+    "title": "Senior Backend Engineer (Python / FastAPI)",
+    "company": "Pacific PayTech Ltd.",
+    "location": "Central, Hong Kong",
+    "salary": "HK$58,000 - HK$72,000/month",
+    "apply_type": "portal_easy_apply",
+    "job_description": "Reposted listing for payment settlement APIs using Python, FastAPI, and PostgreSQL."
+  },
+  {
+    "portal": "indeed_hk",
+    "job_url": "https://hk.indeed.com/rc/clk?jk=4a9f8821c0e7&from=serp&vjs=3",
+    "title": "Staff Platform Engineer",
+    "company": "Victoria Harbour FinCorp",
+    "location": "Quarry Bay, Hong Kong",
+    "salary": "70k - 85k per month",
+    "external_ats_url": "https://victoriaharbour.wd3.myworkdayjobs.com/en-US/Careers/job/Hong-Kong/Staff-Platform-Engineer_R1042",
+    "job_description": "Lead platform reliability across Kubernetes, Terraform, Go, and Python microservices in Hong Kong."
+  },
+  {
+    "portal": "indeed_hk",
+    "job_url": "https://hk.indeed.com/viewjob?jk=9d12bc77ef10&tk=1hxyz",
+    "title": "Full-Stack Software Engineer (React / TypeScript)",
+    "company": "Kai Tak Logistics Tech",
+    "location": "Kwun Tong, Hong Kong",
+    "salary": "HK$48,000 - HK$60,000 / month",
+    "apply_type": "portal_easy_apply",
+    "job_description": "Develop merchant logistics portals with TypeScript, React, Node.js, and PostgreSQL. 5-day work week, hybrid in Kowloon East."
+  }
+]

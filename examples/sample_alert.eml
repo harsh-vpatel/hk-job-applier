@@ -1,0 +1,36 @@
+From: "Jobs & Alerts HK" <alerts@example.com>
+To: "Alex Chan" <alex.chan@example.com>
+Subject: New Hong Kong Software Engineer Roles (JobsDB HK & Indeed HK)
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="hk-alert-boundary-001"
+
+--hk-alert-boundary-001
+Content-Type: text/plain; charset="utf-8"
+
+Daily Hong Kong job matches:
+1. Senior Backend Engineer (Python / FastAPI) - Pacific PayTech (HK) Limited
+   https://hk.jobsdb.com/job/88412011?ref=alert
+2. Cloud Data Engineer - Lion Rock Analytics
+   https://hk.indeed.com/viewjob?jk=77c0de9911aa&from=email
+
+--hk-alert-boundary-001
+Content-Type: text/html; charset="utf-8"
+
+<html>
+  <body>
+    <h3>Your Hong Kong Job Alert</h3>
+    <ul>
+      <li>
+        <a href="https://hk.jobsdb.com/job/88412011?utm_source=email">Senior Backend Engineer (Python / FastAPI) - Pacific PayTech (HK) Limited</a>
+      </li>
+      <li>
+        <a href="https://hk.indeed.com/rc/clk?jk=77c0de9911aa&amp;from=email">Cloud Data Engineer - Lion Rock Analytics</a>
+      </li>
+      <li>
+        <a href="https://hk.jobsdb.com/job/88450002?type=standard">Backend Developer (Go / Python) | Harbour Digital HK</a>
+      </li>
+    </ul>
+  </body>
+</html>
+
+--hk-alert-boundary-001--
