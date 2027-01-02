@@ -1,4 +1,4 @@
-# Local CV / resume files (keep private)
+# Local CV / resume files & private profile (master_profile.example.md is the tracked public template)
 resumes/*
 !resumes/.gitkeep
 master_profile.md
